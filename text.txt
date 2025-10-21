@@ -1,0 +1,40 @@
+<div class="job-item">
+  <div class="job-item__title">
+    <span>Consecutive Candle Counter EA (personal job)</span>
+  </div>
+  <div class="job-item__desc">
+    <div class="job-item__line">
+      <div class="job-item__left-part">
+        <span class="budget">300+  <span>USD</span></span>
+      </div>
+      <div class="job-item__right-part">
+        <div class="job-item__text">
+          Job Title: Custom Consecutive Candle Counter EA with Filters &amp; Manager Mode Description: I need an MT5 EA based on Consecutive Candle Counting (CCC) with separate Bullish/Bearish inputs (e.g., 5/4). It must include key filters: MA50 or EMA20/EMA50 cross, ATR trailing/TP, ADX, RSI, MACD, Donchian, Supertrend, Tick Volume, Spread, Session, and ATR regime. A special Manager Mode is required: the EA supervises trades
+        </div>
+      </div>
+    </div>
+    <div class="job-item__line">
+
+      <div class="job-item__left-part">
+          <div class="job-item__count">
+            <strong>0</strong> Applications
+          </div>
+      </div>
+
+      <div class="job-item__right-part">
+<div class="g-rating  g-rating_v50" onmouseover="if(window.tooltip) window.tooltip(this, createRatingTooltip(['Specification quality','Result check quality','Availability and communication skills'], [5.0,5.0,5.0], 1));"></div><span class="g-rating__info">(1)</span>        <span class="job-item__lang">MQL5</span>
+        <span class="job-item__list-category">
+              <a class="job-item__list-category-item" href="/en/job/expert" data-fz-event="MQL5+Job+Category" data-fz-unit="category" data-fz-value="expert">Experts</a>
+        </span>
+        <span class="job-item__list-skills">
+            <a class="job-item__list-skills-item" href="/en/job/all/forex" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="forex">Forex</a>
+            <a class="job-item__list-skills-item" href="/en/job/all/debugging" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="debugging">Trading robot/indicator debugging</a>
+            <a class="job-item__list-skills-item" href="/en/job/all/strategy-optimization" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="strategy-optimization">Strategy optimization</a>
+            <a class="job-item__list-skills-item" href="/en/job/all/statistics-mathematics" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="statistics-mathematics">Statistics and mathematics</a>
+            <a class="job-item__list-skills-item" href="/en/job/all/cpp" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="cpp">C++</a>
+            <a class="job-item__list-skills-item" href="/en/job/all/custom-graphics" data-fz-event="MQL5+Job+Skills" data-fz-unit="skill" data-fz-value="custom-graphics">Custom graphics</a>
+        </span>
+<time class="job-item__date" datetime="2025-09-07T17:36Z" title="2025.09.07 21:06" datetime-type="humanreadabledate">23 minutes ago</time>      </div>
+    </div>
+  </div>
+</div>
